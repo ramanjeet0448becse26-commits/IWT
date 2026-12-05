@@ -1,0 +1,29 @@
+	<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="utf-8"/> <meta content="width=devicewidth,initial-scale=1" name="viewport"/> 
+<title>Student Profile Selectors</title> 
+ 
+<style> body{ font-family:Arial; color:#20354a 
+} p{ 
+color:#445 } .highlight{ background:#fff0b8; padding:5px 
+}  
+#student-name{ color:#1d5d91; font-size:26px 
+}  
+ 
+ 
+	input{ border:2px solid #6a9b78; padding:8px }  .profile{ line-height:1.7 
+}  
+p.highlight{ font-weight:bold 
+} 
+</style></head> 
+<body> 
+<main class="profile"> 
+ 
+<h1 id="student-name">Student Profile</h1> 
+<p>Element selector styles all paragraphs;  
+body text color is inherited.</p> <p class="highlight">Class selector: 
+highlighted achievement.</p> 
+<label for="email">Email</label> <input id="email" type="email" value="student@example.com"/>           <p class="highlight">Combined selector: 
+p.highlight is bold.</p>           </main></body>                     
+</html> 
