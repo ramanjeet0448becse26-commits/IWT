@@ -1,0 +1,61 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="utf-8"/> 
+<meta content="width=device-width,initial-scale=1"  name="viewport"/> 
+<title>Course Information</title> 
+<style> body{ font-family:Arial;margin:24px; color:# 20354a 
+} nav{ margin-right:14px 
+} table{ border-collapse:collapse; width:100%; margin-top:12px 
+} 
+th,td{border:1px solid #9aafbf; padding:9px; text-align:left 
+} 
+
+ th{ background:#e4edf5 
+} 
+</style> 
+</head> 
+<body> 
+<h1>Web Technolog ies Course</h1> 
+<nav> 
+<a href="#overview">Overview</a> 
+<a href="#topics">Topics</a> 
+<a href="#schedule">Sche dule</a></nav> 
+<section id="overview"> 
+<h2>Overview</h2> 
+<p>Learn to structure and style responsive web pages.</p> 
+</section> 
+<section id="topics"> 
+<h2>Topics</h2> 
+<ol> 
+<li>HTML 
+<ul> 
+<li>Document structure</li> 
+<li>Forms and media</li> 
+</ul></li> 
+<li>CSS<ul> 
+<li>Selectors</li> <li>Responsive layout</li></ul> 
+</li></ol> 
+ 
+</section> 
+<section id="schedule"> 
+<h2>Weekly Plan</h2> 
+<table><tr><th>Week</th> 
+<th>Topic</th> 
+<th>Activity</th></tr> 
+ 
+<tr><td>1</td> 
+<td>HTML5</td> 
+<td>Profile page</td></tr> 
+<tr><td>2</td> 
+<td>CSS</td> 
+<td>Styled layout</td></tr> 
+<tr><td>3</td> 
+<td>Responsive design</td> 
+<td>Media queries</td></tr> 
+ 
+</table> 
+<p> <a href="https://developer.mozilla.org/US/docs/Web/HTML">HTML reference</a></p> 
+</section> 
+</body> 
+</html> 
