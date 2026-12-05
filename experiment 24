@@ -1,0 +1,66 @@
+<!-- Mini project: responsive college event portal. Save as index.html. --> 
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="utf-8"/> <meta content="width=devicewidth,initial-scale=1" name="viewport"/> 
+<meta content="College events, workshops, and student activities." name="description"/> 
+<title>Campus Connect</title> 
+<link href="https://cdn.jsdelivr.net/npm/boots trap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/> 
+ 
+<style> body{ 
+font-family:Arial; color:#20354a 
+} .hero{ background:#173b5e; color:white; 
+
+padding:clamp(28px,6vw,64px) 0 
+} 
+.event-card{ height:100%; border:1px solid #d5e0e8; border-radius:12 px; padding:20px 
+} 
+.event-art{ height:110px; border-radius:8px; background:linear-
+gradient(135deg,#d7e9f5,#f3c16c); 
+display:grid; place-items:center; font-weight:bold 
+}. 
+btn-primary{ background:#1d5d91; border-color:#1d5d91 
+} 
+</style> 
+</head><body> 
+ 
+<nav class="navbar navbar-expand-lg navbar-light bg-light"> 
+<div class="container"> 
+<a class="navbar-brand" href="#home">Campus Connect</a> 
+<div class="navbar-nav"> 
+
+<a class="nav-link" href="#events">Events</a><a class="navlink" href="#contact">Contact</a> 
+</div></div></nav> 
+ 
+<header class="hero" id="home"> 
+<div class="container"> 
+<h1>Discover Campus Life</h1> 
+<p>Events, workshops, and opportunitie s to connect.</p> 
+<a class="btn btn-light" href="#events">Explore events</a> 
+</div></header> 
+ 
+<main class="container py-4"> 
+<section id="events"> 
+<h2 class="mb-3">Upcoming events</h2> 
+<div class="row g-3"> 
+<div class="col-md-4"> 
+<article class="event-card"> 
+<div class="event-art">TECH FEST</div> 
+<h3 class="h5 mt-3">Techno logy Festival</h3> 
+<p>Showcase ideas and prototypes.</p> 
+</article></div> 
+<div class="col-md-4"> 
+<article class="event-card"> 
+<div class="event-art">WORKSHOP</div> 
+<h3 class="h5 mt-3">Web Workshop</h3> 
+<p>Practice modern frontend basics.</p> 
+</article></div> 
+<div class="col-md-4"> 
+<article class="event-card"> 
+<div class="event-art">CULTURE</div> 
+<h3 class="h5 mt-3">Cultural Evening</h3> <p>Celebrate student creativity.</p></article></div> 
+</div></section> 
+<section class="my-4" id="contact"> 
+<h2>Get updates</h2> <form><label class="form-label" for="email">Email address </label> <input class="form-control mb-2" id="email" required="" type="email"/> <button class="btn btn-primary" type="submit">Subscribe</button> </form></section></main> <footer class="bg-light p-3 textcenter">Campus Connect · Student activities                      
+</footer>                   
+</body></html>  
