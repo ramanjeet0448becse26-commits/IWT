@@ -1,0 +1,33 @@
+<!-- Practical workflow and sample responsive page --> 
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="utf-8"/> 
+<meta content="width=device-width,initialscale=1" name="viewport"/> 
+<title>Responsive Event</title> 
+ 
+<style> body{ font-family:Arial; margin:0; color:#20354a 
+} header{ padding:22px; background:#173b5e; color:white } 
+.gallery{ 
+
+display:grid; grid-template-columns:repeat(   3,1fr); gap:12px; padding:20px 
+} .image{ min-height:130px; background:linear-
+gradient(135deg,#d8e8f2,#f4c16e);   display:grid; 
+place-items:center; border-radius:8px 
+} 
+@media(max-width:700px){.gallery{grid-templatecolumns :1fr 
+  1fr} 
+} 
+@media(max-width:420px){.gallery{grid-templatecolumns:1fr} 
+} 
+</style></head> 
+<body><header> 
+ 
+<h1>College Event Highlights</h1> <p>Responsive gallery and performance testing</p> 
+</header> 
+ 
+<main class="gallery"> 
+<div aria-label="Stage illustration" class="image" role="img">Stage</div> 
+<div aria-label="Workshop illustration" class="image" role="img">Workshop</div> <div aria-label="Audience illustration" class="image" role="img">Audience 
+</div></main> 
+</body></html>     
