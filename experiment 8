@@ -1,0 +1,36 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="utf-8"/> 
+<meta content="width=device-width, initialscale=1" name="viewport"/> 
+<meta content="Explore the Web Technologies course, learning outcomes, and topics." name="description"/> 
+<meta content="web technologies, HTML5, CSS3, course" name="keywords"/> 
+<meta content="Department of CSE" name="author"/> 
+<title>Web Technologies Course | CSE</title> 
+<link href="favicon.png" rel="icon" type="image/png"/> 
+<style> body{ 
+font-family:Arial; margin:0; color:#20354a 
+} 
+ 
+ 
+
+header,footer{ background:#173b5e; color:white; padding:20px 
+} main{ max-width:900px; margin:auto; padding:24px 
+} .tag{ display:inline-block; background:#e4edf5; padding:8px; border-radius:5px; margin:4px } 
+</style> 
+</head> 
+<body> 
+<header> 
+ 
+<h1>Web Tec hnologies Course</h1> 
+<p>Department of Computer Science and Engineering</p></header> 
+<main> 
+<section> 
+<h2>Co urse overview</h2> 
+<p>Learn how to build accessible, responsive web experiences using HTML5, CSS3, and mo dern layout techniques.</p></section> 
+<section> 
+<h2>Learning outcomes</h2> 
+<p class="tag">Semantic HTML</p> 
+<p class="tag">CSS styling</p> <p class="tag">Responsive design</p></section></main> 
+<footer>Course information · Department of CSE</footer>                       
+</body></html> 
