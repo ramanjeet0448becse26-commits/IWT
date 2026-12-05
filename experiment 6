@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1"
+name="viewport"/>
+<title>Student Registration</title>
+<style>
+body{
+font-family:Arial;
+background-color:#f3f6fa;
+padding:20px
+}
+.form{
+max-width:620px;
+margin:auto;
+background:white;
+padding:24px;
+border-radius:12px;
+box-shadow:0 2px 12px #ccd5df;
+}
+label{display:block;
+margin-top:12px;
+font-weight:600
+}
+input,select,textarea
+{
+box-sizing:border-box;
+width:100%;
+padding:9px;
+margin-top:5px;
+border:1px solid #aab8c5;
+border-radius:5px
+}
+.inline{
+width:auto
+}
+.buttons{
+margin-top:16px
+}
+button{
+padding:10px;
+border:0;
+border-radius:5px;
+background:#1d5d91;color:white;
+margin-right:8px
+}
+</style>
+</head><body>
+23
+<form class="form">
+<h1>Student Registration</h1>
+<label for="name">Full name</label>
+<input id="name" name="name" type="text">
+<label
+for="password">Password</label>
+<input id="password" name="password"
+type="password"/><label>Gender</label>
+<div class="inline"><input id="female" name="gender"
+type="radio" value="female">
+<label for="female"
+style="display:inline">Female</label>
+<input id="male" name="gender" type="radio"
+value="male"/>
+<label for="male"style="display:inline">Male</label
+</div>
+<label>Interests</label>
+<div class="inline">
+<input id="web" name="interest" type="checkbox"
+value="web"/>
+<label for="web" style="display:inline">Web
+development</label>
+<input id="design" name="interest" type="checkbox"
+value="design">
+<label for="design"
+style="display:inline">Design</label>
+</div>
+<label<select id="course" name="course"><option
+value="HTML">Select a course</option>
+<option>B.E. CSE</option>
+<option>B.E IT</option></select>
+<label for="about">Address / comments </label>
+<textarea id="about" rows="3"></textarea>
+<div class="buttons"><button type="submit">
+Register</button>
+<button type="reset">Reset</button>
+</div></form>
+</body></html> for="course">Course</label>
