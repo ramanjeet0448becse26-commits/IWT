@@ -1,0 +1,10 @@
+<!-- Deployment procedure (requires the user's GitHub account and repository). --> 1. Sign in to GitHub and create a repository, e.g. student-website. 
+2.	Add index.html, CSS files, images, and other static assets. 
+3.	Commit and push the files to the main branch. 
+4.	Open repository Settings Pages. 
+5.	Under Build and deployment, choose Deploy from a branch. 
+6.	Select branch main and folder /(root), then Save. 
+7.Wait for the deployment workflow to finish and open the published URL shown in Settings Pages. 
+ 8. Test links, assets, responsiveness, and browser console on the published site. 
+  
+ 
