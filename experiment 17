@@ -1,0 +1,41 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="utf-8"/> <meta content="width=devicewidth,initial-scale=1" name="viewport"/> 
+<title>CSS Motion Demo</title> 
+ 
+<style> body{ font-family:Arial; background:#f4f7fa; padding:24px; color:#20354a 
+} .cards{ display:flex; gap:18px; flex-wrap:wrap 
+} .card{ background:white; border:1px solid #d5e0e8; border-radius:12px; padding:20px; 
+
+width:230px; transition:transform .25s,box-shadow .25s 
+} 
+.card:hover 
+{ transform:translateY(-6px)   scale(1.02); box-shadow:0 8px 20px #c6d4df 
+} button{ padding:10px 14px; border:0; border-radius:5px; background:#1d5d91; color:white; 
+transition:background 
+3s,transform .3s 
+} button:hover{ background:#123d61; transform:scale(1.05)} 
+.orb{ width:60px; height:60px; border-radius:50%; background:#f0b44c; 
+animation:bob 1.8s ease-in-out infinite 
+alternate 
+} 
+@keyframes bob 
+{ from{transform:translateY(0)} to { transform:translateY(18px)}} 
+</style> 
+</head><body> 
+ 
+<h1>CSS Transforms, Transitions &amp; Animation</h1> 
+<div aria-label="Animated circle" class="orb"></div> 
+<div class="cards"> 
+<article class="card"> 
+<h2>Interactive Card </h2> 
+<p>Hover to see a transform and shadow transition.</p> 
+<button>Explore</button> 
+</article> 
+ 
+<article class="card"> 
+<h2>Motion Design</h2> 
+<p>Keyframes animate the floating circle above.</p> <button> Learn more </button>
+</article> </div>                 
+</body></html> 
