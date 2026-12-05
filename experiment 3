@@ -1,0 +1,44 @@
+	<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="utf-8"/> 
+<meta content="width=device-width, initial-scale=1" name="viewport"/> 
+<title>CSE Department</title> 
+<style> body{   font-family:Arial;  margin:0; color:#183047} 
+ header,footer{ background:#173b5e; color:white; padding:20px 
+}    nav{ background:#dceaf4; padding:12px 
+} 
+ 
+
+	  nav{ margin-right:18px 
+} main{ display:grid; grid-template-columns:2fr 
+1fr; gap:18px; padding:20px 
+} article,aside{ padding:16px; border:1px solid #c7d5df; border-radius:8px 
+} h1{ margin:0 } 
+</style> 
+</head> 
+<body> 
+<header> 
+<h1>Computer Science &amp; Engineering</h1> 
+<p>Department overview</p> 
+</header> 
+<nav> 
+<a href="#about">About</a> 
+<a href="#programs">Programs</a> 
+	<a href="#contact">Contact</a> 
+</nav> 
+<main> 
+<section id="about"> 
+<article> 
+<h2>About the Department</h2> 
+<p>We build foundations in computing, problem- solving, and software development.</p> 
+<h2 id="programs">Academic Focus</h2> 
+<p>Programming · Web technolo gies · 
+Data structures</p> 
+</article> 
+</section> 
+<aside> 
+<h2>Notice</h2> 
+<p>Lab sessions and academic updates are announced here.</p></aside></main> 
+<footer id="contact">Department of CSE · Contact the department                   office</footer>               
+</body></html> 
