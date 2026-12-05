@@ -1,0 +1,61 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="utf-8"/> 
+<meta content="width=device-width,initialscale=1" name="viewport"/> 
+<title>Student Portal</title> 
+<style> body{ margin:0; font-family:Arial; color:#20354a; background:#f4f7fa 
+} header{ 
+background:#173b5e; color:white; padding:18px 
+} nav{ display:flex; gap:18px; 
+
+background:#e3edf5; padding:12px 20px 
+} main{ padding:20px; max-width:1000px; margin:auto 
+} .grid{ display:grid; grid-template-columns:repeat(auto-
+fit,minmax(220px,1fr)); 
+gap:14px 
+} 
+.card,form{background:white; padding:18px; border-radius:10px; border:1px solid #d5e0e8 
+} button{ background:#1d5d91; color:white; padding:10px 14px; border:0; 
+border-radius:5px; 
+  } input{ padding:9px; width:90%; margin:8px 
+
+} 
+#feedback{ color:#17683a; font-weight:bold 
+} 
+</style>< 
+/head><body> 
+<header> 
+ 
+<h1>Student Portal</h1> <p>Welcome to your academic dashboard</p></header> 
+<nav><a href="#dashboard">Dashboard</a> 
+<a href="#services">Services</a> 
+<a href="#feedback-form"> Feedback</a> </nav> 
+<main> 
+<section id="dashboard"> 
+<h2>Dashboard</h2> 
+<div class="grid"> 
+<div class="card"> 
+<h3>Courses</h3> 
+<p>View enrolled courses and resources.</p> 
+<button>View courses</button></div> 
+ 
+<div class="card"> 
+<h3>Timetable</h3> 
+<p>Check classes and upcoming activities.</p> 
+<button>View timetable</button></div> 
+</div></section> 
+<section id="services"> 
+<h2>Quick services</h2> 
+<p>Access student services from one place.</p> 
+</section> 
+<section id="feedback-form"> 
+ 
+<form> 
+<h2>Feedback</h2> 
+<label for="message">Your message</label> 
+<input id="message" required=""/> 
+<button type="submit">Send feedback</button> 
+<p id="feedback"></p>            
+</form></section>             
+</main></body></html> 
