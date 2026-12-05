@@ -1,0 +1,50 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="utf-8"/> 
+<meta content="width=device-width,initialscale=1" name="viewport"/> 
+<title>Accessible Student Portal</title> 
+ 
+<style> body{ font-family:Arial; line-height: 1.6; margin:0; color:#183047 
+} a,button,input{ font:inherit 
+} a:focus,button:focus,input:focus{ outline:3px solid #f2a900; outline-offset:2px 
+} 
+ 
+ 
+
+.skip{ position:absolute; left:-9999px } 
+.skip:focus{ left:10px; top:10px; background:white; padding:8px 
+} header,footer{ padding:18px; background:#173b5e; color:white 
+} main{ padding:22px; max-width:800px; margin:auto 
+} label{ display:block; font-weight:bold; margin-top:12px 
+} input{ padding:10px; width:100%; 
+box-sizing:border-box 
+} button{ 
+
+margin-top:14px; padding:10px 16px 
+} img{max-width:100%} 
+</style></head> 
+<body>  
+ 
+<a class="skip" href="#main">Skip to main content</a> 
+<header> 
+<h1>Accessible Student Portal</h1> </header> 
+<nav aria-label="Main navigation"> 
+<a href="#profile">Profile</a>  
+<a href="#contact">Contact</a> 
+</nav> 
+<main id="main"> 
+<section id="profile"> 
+<h2>Student profile</h2> 
+<img alt="Illustration representing a student profile" src="student-avatar.png"> <p>Manage your academic details and contact information.</p> 
+</section> 
+<section id="contact"> 
+<h2>Contact details</h2> 
+ 
+<form> 
+<label for="email">Email address</label> 
+<input id="email" type="email">        <small id="email-help">Use an address you check regularly.</small>              
+<button type="submit">Save details</button>    
+</form></section></main>       
+<footer>Student services</footer>    
+</body></html> 
