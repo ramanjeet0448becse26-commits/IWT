@@ -1,0 +1,26 @@
+<!-- index.html --> 
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="utf-8"/> 
+<meta content="width=device-width,initialscale=1" name="viewport"/> 
+<title>CSS Styling Methods</title> 
+<link href="style.css" rel="stylesheet"> 
+<style> h2{ color:#1d5d91; font-size:1.5rem 
+} .intro{ line-height:1.7; background:#eef4f8; padding:12px 
+} 
+</style></head> 
+<body style="font-family:Arial,sans-serif; margin:24px; color:#20354a"> 
+ 
+ 
+<h1>CSS Styling Methods</h1> 
+<h2>Internal CSS</h2> 
+<p class="intro">This paragraph uses an internal class selector and relative units.</p> 
+<p class="external">This paragraph is styled by the external stylesheet. <p style="color:#a34125; 
+font-weight:bold">This sentence uses inline CSS.</p>  
+<p class="external"> 
+</body></html> /* style.css */  
+.external{  color:#17683a;  
+font-size: 18px;                          
+letter-spacing:3px;                             
+} 
