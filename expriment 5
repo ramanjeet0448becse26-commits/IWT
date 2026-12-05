@@ -1,0 +1,38 @@
+	<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="utf-8"/> <meta content="width=devicewidth,initial-scale=1" name="viewport"/> 
+<title>College Tech Fest</title> 
+<style> body{ font-family:Arial; margin:0; color:#20354a 
+} .hero{ padding:28px; background:#173b5e; color:white; } 
+.content{ padding:22px 
+} .poster{ height:140px; 
+ 
+
+	 background:linear-gradient(120deg, 
+#f5b942,#f0784b); display:grid; place-items:center; color:#172f49; font-size:30px; font-weight:bold; border-radius:10px 
+} audio,video{ width:100%; max-width:420px 
+} section{ margin:16px; padding:15px; background:#f1f5f8; border-radius:8px 
+} 
+</style> 
+</head> 
+<body> 
+<header class="hero"> 
+<h1>Campus Tech Fest 2026</h1> 
+<p>Learn · Create · Connect</p></header> 
+<main class="content"> 
+<div aria-label="Abstract event poster" class="poster" role="img">TECH FEST</div> 
+<section> 
+	<h2>Event audio</h2> 
+<audio aria-label="Event audio sample" controls=""> 
+<source src="event-intro.mp3" type="audio/mpeg"/>Your browser does not support audio. 
+</audio> 
+<p>Place event-intro.mp3 beside this 
+HTML file to enable playback.</p> 
+</section> 
+<section> 
+<h2> Event video</h2> 
+<video controls="" poster="eventposter.jpg"> 
+<source src="event-highlights.mp4" type="video/mp4"/>Your browser does not support 
+ video.</video>                   <p>Place event-highlights.mp4 beside this HTML file to enable playback.</p></section>     
+</main></body></html> 
