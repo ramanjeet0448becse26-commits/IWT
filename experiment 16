@@ -1,0 +1,35 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="utf-8"/> <meta content="width=devicewidth,initial-scale=1" name="viewport"/> 
+<title>Pseudo Classes and 
+Elements</title>  
+<style> body{ font-family:Arial; padding:24 px; color:#20354a 
+} 
+.tag::before 
+{ content:" ";color:#c17b00 
+} 
+.tag::after{ content:" "; color:#17683a 
+} 
+ 
+ 
+
+a{ color:#1d5d91 
+} a:hover { color:#a34125; text-decoration:none 
+} a:focus { outline:2px solid #c17b00 
+} li:first-child{ font-weight:bold; color:#1d5d91; 
+} button:hover{ background:#123d61 
+} button{ background:#1d5d91; color:white; padding :10px 16px; border:0; 
+border-radius:5px 
+} 
+</style> 
+</head><body> 
+ 
+<h1>Pseudo Selectors Demo</h1> 
+<p class="tag"> Featured learning resource</p> 
+<h2>Topics</h2> 
+<ul><li>HTML5 semantics</li> 
+<li>CSS selectors</li> 
+<li>Responsive layout</li></ul> <p> <a href="#resources">Hover or keyboard-focus this link</a></p>    
+<button>Hover over me</button>   
+</body></html> 
