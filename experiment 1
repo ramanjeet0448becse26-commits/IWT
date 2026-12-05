@@ -1,0 +1,5 @@
+ <!-- No application code is required for this observation practical. --> 
+<!-- Steps: Open a webpage in Chrome/Edge; press 
+F12; select Network; reload. --> 
+<!-- Inspect request URL, method, status, headers, response, and timing. --> 
+<!-- Client sends an HTTP request; server returns an HTTP response. --> 
