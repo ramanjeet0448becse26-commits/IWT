@@ -1,0 +1,40 @@
+<!-- Corrected example: save as index.html --> 
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="utf-8"/> <meta content="width=devicewidth,initial-scale=1" name="viewport"/> 
+<title>Corrected College Page</title> 
+ 
+<style> body{ font-family:Arial; margin:0; color: #20354a 
+} header{ 
+background:#173b5e; color:white; padding:20px 
+}  nav{ 
+
+display:flex; gap:16px; padding:14px; background:#e4edf5 
+} main{ padding:22px 
+} a{ color:#1d5d91 
+}  .cards{ display:flex; gap:16px; flex-wrap:wrap 
+} .card{ 
+border :1px solid#c7d5df; padding:16px; border-radius:8px; flex:1 1 220px 
+} 
+</style></head> 
+<body><header> 
+ 
+<h1>College Website</h1></header> 
+<nav> <a href="#about">About</a> 
+<a href="#courses">Courses</a> 
+</nav> 
+<main><sectionid="about"> 
+<h2>About us</h2> 
+<p>Corrected layout and semantic structure.</p> 
+<section id="courses"> 
+<h2>Courses</h2> 
+<div class="cards"> 
+<article class="card">Computer Science 
+</article> 
+ 
+<article class="card">Information 
+Technology</article> 
+</div></section> 
+</section id="about"> 
+</main></body></html>  
